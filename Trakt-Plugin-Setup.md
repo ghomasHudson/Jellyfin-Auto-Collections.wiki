@@ -4,7 +4,7 @@
 3. Add these to the config file:
 ```yaml
   trakt:
-    enabled: false
+    enabled: true
     list_ids:
       - "movies/boxoffice"
       - "shows/popular"
