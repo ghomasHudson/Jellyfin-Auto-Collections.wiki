@@ -1,3 +1,5 @@
+
+## Setup
 1. Go to https://trakt.tv/oauth/applications/new and fill out the form. It doesn't matter what values you enter here (you can put `https://localhost` for the redirect uri - we won't be using it)
 2. Press submit. On the next page, copy the Client ID and Client Secret.
 ![image](https://github.com/ghomasHudson/Jellyfin-Auto-Collections/assets/13795113/2520eea4-00e6-4e97-891e-859a9582e92a)
