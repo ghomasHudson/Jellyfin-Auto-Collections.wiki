@@ -32,14 +32,19 @@ plugins:
     enabled: true
     list_ids:
       - tags: ["film noir"]
-      - genres: ["Mystery"]
+        genres: ["Mystery"]
 ```
 
 Wes Anderson movies:
 
 ```yaml
-- person: ["Wes Anderson"] 
-  includeItemTypes: ["Movie"]        
-  list_name: "Wes Anderson Collection"
-  list_desc: "Movies where Wes Anderson features."
+plugins:
+  ...
+  jellyfin_api:
+    enabled: true
+    list_ids:
+      - person: ["Wes Anderson"] 
+        includeItemTypes: ["Movie"]        
+        list_name: "Wes Anderson Collection"
+        list_desc: "Movies where Wes Anderson features."
 ```
