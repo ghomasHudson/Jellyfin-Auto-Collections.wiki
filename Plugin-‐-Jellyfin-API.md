@@ -4,6 +4,8 @@ This allows for collections such as "Mystery movies before 1960" etc. The [Jelly
 
 Use `list_name` and `list_desc` to set the collection name and description to something more human readable.
 
+Adding `includeItemTypes: ["Movie","Series"]` filters for only Movies and TV Shows and prevents collections from including individual episodes of shows.
+
 ## Examples
 A "Movies of the Day" collection, which showcases three different, highly-rated movies each time the script runs. 
 
