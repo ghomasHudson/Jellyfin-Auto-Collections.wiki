@@ -30,7 +30,7 @@ Navigate to Admin>Dashboard>Advanced>API Key and create a new api key. Copy the 
 
 ID of your jellyfin user. Found in the URL when you navigate to your user in the Dashboard.
 
-# query_parameters (optional)
+## query_parameters (optional)
 
 Enables global filters. Useful for things such as limiting the collections to a single library, e.g:
 
