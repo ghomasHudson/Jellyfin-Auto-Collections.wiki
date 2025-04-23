@@ -5,7 +5,7 @@ This allows for collections such as "Mystery movies before 1960" etc. The [Jelly
 Use `list_name` and `list_desc` to set the collection name and description to something more human readable.
 
 ## Examples
-A Movies of the Day" collection, which showcases three different, highly-rated movies each time the script runs. 
+A "Movies of the Day" collection, which showcases three different, highly-rated movies each time the script runs. 
 
 ```yaml
 plugins:
@@ -22,8 +22,8 @@ plugins:
         list_desc: "3 highly-rated movies"
 ```
 
-Film-noir, mystery movies:
 
+By tag and genre, e.g. Film-noir, mystery movies:
 
 ```yaml
 plugins:
@@ -33,10 +33,10 @@ plugins:
     list_ids:
       - tags: ["film noir"]
         genres: ["Mystery"]
+        list_name: "Film-Noir Mysteries"
 ```
 
-Wes Anderson movies:
-
+By person, e.g. Wes Anderson Movies:
 ```yaml
 plugins:
   ...
@@ -47,4 +47,39 @@ plugins:
         includeItemTypes: ["Movie"]        
         list_name: "Wes Anderson Collection"
         list_desc: "Movies where Wes Anderson features."
+```
+
+By a free-text search:
+```yaml
+plugins:
+  ...
+  jellyfin_api:
+    enabled: true
+    list_ids:
+      - searchTerm: "Asterix"
+        list_name: "Asterix & Obelix"
+```
+
+By studio:
+```yaml
+plugins:
+  ...
+  jellyfin_api:
+    enabled: true
+    list_ids:
+      - studios: ["Marvel Studios","Marvel Entertainment"]
+        list_name: "Studio: Marvel"
+        includeItemTypes: ["Movie"]
+```
+
+By year:
+```yaml
+plugins:
+  ...
+  jellyfin_api:
+    enabled: true
+    list_ids:
+      - years: [2025]
+        list_name: "2025 Movies"
+        includeItemTypes: ["Movie"]
 ```
